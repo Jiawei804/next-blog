@@ -4,7 +4,25 @@
   <url>
     <loc>https://jiaweijson.top/next-blog/2026/06/lizhi/</loc>
     
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jiaweijson.top/next-blog/2025/01/summary_2024/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jiaweijson.top/next-blog/2024/12/compass_without_needle/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -29,7 +47,7 @@
   </url>
   
   <url>
-    <loc>https://jiaweijson.top/next-blog/categories/index.html</loc>
+    <loc>https://jiaweijson.top/next-blog/tags/index.html</loc>
     
     <lastmod>2024-12-17</lastmod>
     
@@ -38,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://jiaweijson.top/next-blog/tags/index.html</loc>
+    <loc>https://jiaweijson.top/next-blog/categories/index.html</loc>
     
     <lastmod>2024-12-17</lastmod>
     
@@ -49,7 +67,7 @@
 
   <url>
     <loc>https://jiaweijson.top/next-blog</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -57,7 +75,7 @@
   
   <url>
     <loc>https://jiaweijson.top/next-blog/tags/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -66,21 +84,21 @@
   
   <url>
     <loc>https://jiaweijson.top/next-blog/categories/%E6%9D%82%E8%B0%88/</loc>
-    <lastmod>2026-06-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jiaweijson.top/next-blog/categories/%E6%9D%82%E8%B0%88/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://jiaweijson.top/next-blog/categories/%E6%9D%82%E8%B0%88/%E6%95%A3%E6%96%87/</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jiaweijson.top/next-blog/categories/%E6%9D%82%E8%B0%88/%E9%9A%8F%E7%AC%94/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
